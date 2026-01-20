@@ -1,0 +1,24 @@
+h1      {
+    color: blue;
+    font-size: 50px;
+    font-weight: 200;
+    font-style: italic;
+    text-align: center;
+    background-color: lightsalmon;
+    border-width: 5px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 50%;
+}
+p       {
+    color: green;
+}
+
+#hobbies {
+    color: red;
+}
+
+img      {
+    width: 600px;
+    height: auto;
+}

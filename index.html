@@ -6,23 +6,46 @@
     <title>My first website</title>
 </head>
 <body>
-    <h1>Welcome to my first website</h1>
+    <header>
+        <h1>Welcome to my first website</h1>
+        <link rel="stylesheet" href="styles/index.css">
+        <nav>
+            <ul>
+                <li><a href="#My-dog">My dog</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>This website will introduce <strong>me</strong></p>
+    <main>
+        <section>
+        <p>This website will introduce <strong>me</strong></p>
+        </section>
+        <section> 
 
     <h2>About me</h2>
     <p>My name is Oliver Ekblad and I am 25 years old. I live in Sala, Sweden.</p>
 
-    <h2>My hobbies</h2>
-    <p>My hobbies include going to the gym and playing video games.</p>
-
+        </section>
+        <section id="hobbies">
+            <h2>My hobbies</h2>
+            <p>My hobbies include going to the gym and playing video games.</p>
+        
     <br>
 
     <p>I also enjoy watching movies, reading books and cooking good food.</p>
 
-    <br>
+        <br>
 
+</section>
+<section id="My-dog">
+    <p>This is my dog Nala</p>
+    <img src="images/Nala sover.jpg" alt="My dog sleeping" title="My sleeping dog">
+</section>
+
+    </main>
+<footer>
     <p><small>This website was created on <time datetime="2026-01-15"><b>January 15, 2026</b></time>.</small></p>
+</footer>
 
 </body>
 </html>
